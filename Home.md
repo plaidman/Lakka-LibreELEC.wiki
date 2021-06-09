@@ -1,4 +1,4 @@
-## Duckstation
+## Duckstation (psx)
 - download from https://www.duckstation.org/libretro/duckstation_libretro_linux_aarch64.zip 
 - unzip and pop the .so file in /lakka/storage/cores
 - RA options:
@@ -11,7 +11,7 @@
     - texture filtering to bilinear
     - pgxp geometry correction on
 
-## MelonDS
+## MelonDS (nds)
 - RA options:
     - threaded video on
     - games may need OC as high as 1.7ghz
