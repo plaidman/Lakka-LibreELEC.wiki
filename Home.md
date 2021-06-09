@@ -15,8 +15,10 @@
 - RA options:
     - threaded video on
     - games may need OC as high as 1.7ghz
-    - touch mode: touch
+    - ** TEST WITH OPENGL
 - core options:
     - threaded software renderer
+    - touch mode: touch
     - JIT enabled
     - JIT block size 32
+    - ** TEST WITH OPENGL
