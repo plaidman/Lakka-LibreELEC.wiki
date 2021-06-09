@@ -15,6 +15,7 @@
 - RA options:
     - threaded video on
     - games may need OC as high as 1.7ghz
+    - touch mode: touch
 - core options:
     - threaded software renderer
     - JIT enabled
