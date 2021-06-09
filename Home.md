@@ -4,7 +4,7 @@
 - RA options:
     - turn audio driver to alsathread (this breaks dock support)
     - video driver to vulkan
-    - some games may require OC to 1.2ghz
+    - most games run with stock or 1.2ghz
 - core options:
     - gpu renderer to vulkan
     - internal resolution to 3x
@@ -14,7 +14,7 @@
 ## MelonDS (nds)
 - RA options:
     - threaded video on
-    - games may need OC as high as 1.7ghz
+    - start with 1.5ghz OC and add as necessary
     - ** TEST WITH OPENGL
 - core options:
     - threaded software renderer
