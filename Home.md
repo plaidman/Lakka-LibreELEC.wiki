@@ -12,6 +12,7 @@
     - texture filtering to bilinear
     - pgxp geometry correction on
 
+
 ## MelonDS (nds)
 - RA options:
     - pulse audio is fine
@@ -24,3 +25,12 @@
     - JIT block size 32
     - opengl renderer disabled
     - 1x internal resolution
+
+
+## YabaSanshiro (saturn)
+- RA options:
+    - pulse audio is fine
+    - threaded video on
+    - vsync off
+    - bilinear filter on
+    - 1.2-1.5 ghz OC
