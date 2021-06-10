@@ -19,7 +19,7 @@
     - bilinear filter on
     - start with 1.5ghz OC and add as necessary
 - core options:
-    - threaded software renderer
+    - threaded software renderer enabled
     - JIT enabled
     - JIT block size 32
     - opengl renderer disabled
