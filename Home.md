@@ -14,11 +14,12 @@
 ## MelonDS (nds)
 - RA options:
     - threaded video on
+    - bilinear filter on
     - start with 1.5ghz OC and add as necessary
-    - ** TEST WITH OPENGL
 - core options:
     - threaded software renderer
     - touch mode: touch
     - JIT enabled
     - JIT block size 32
-    - ** TEST WITH OPENGL
+    - opengl renderer disabled
+    - 1x internal resolution
